@@ -1,9 +1,9 @@
 <?php
 /*
-Plugin Name: Plugin with Composer
+Plugin Name: Elementor Basic Plugin
 Description: A plugin that uses Composer for dependency management.
 Version: 1.0.0
-Author: Your Name
+Author: Shohan
 */
 namespace Shohan\PluginAddon;
 
